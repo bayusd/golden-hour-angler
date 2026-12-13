@@ -13,28 +13,28 @@
   "winDay": {
     "mode": "dayend",
     "paused": false,
-    "catches": 11,
-    "coins": 354,
-    "dayValue": 399,
+    "catches": 10,
+    "coins": 202,
+    "dayValue": 247,
     "target": 150,
     "dayLeft": 0,
     "won": true,
-    "power": 1,
+    "power": 0.8301700000000223,
     "charging": false,
     "fight": null,
     "stats": {
-      "casts": 13,
-      "hooks": 11,
+      "casts": 15,
+      "hooks": 10,
       "snapped": 0,
       "escaped": 0,
-      "missed": 2
+      "missed": 4
     },
     "upgrades": {
       "line": 0,
       "lure": 0,
       "rod": 1
     },
-    "wallSeconds": 48.539
+    "wallSeconds": 44.113
   },
   "loseDay": {
     "mode": "dayend",
@@ -65,44 +65,44 @@
     "mode": "dayend",
     "paused": false,
     "catches": 9,
-    "coins": 352,
-    "dayValue": 397,
+    "coins": 367,
+    "dayValue": 412,
     "target": 150,
     "dayLeft": 0,
     "won": true,
-    "power": 0.7455099999999926,
+    "power": 1,
     "charging": false,
     "fight": null,
     "stats": {
       "casts": 14,
-      "hooks": 10,
-      "snapped": 1,
+      "hooks": 9,
+      "snapped": 0,
       "escaped": 0,
-      "missed": 3
+      "missed": 5
     },
     "upgrades": {
       "line": 0,
       "lure": 0,
       "rod": 1
     },
-    "wallSeconds": 47.02
+    "wallSeconds": 44.517
   },
   "screenshots": [
     {
       "name": "1-cover-fight.jpg",
-      "bytes": 140956
+      "bytes": 141042
     },
     {
       "name": "2-deep-bite.jpg",
-      "bytes": 137064
+      "bytes": 137644
     },
     {
       "name": "3-catch-reveal.jpg",
-      "bytes": 109516
+      "bytes": 109179
     },
     {
       "name": "4-tackle-shop.jpg",
-      "bytes": 107124
+      "bytes": 106099
     }
   ],
   "pass": true
