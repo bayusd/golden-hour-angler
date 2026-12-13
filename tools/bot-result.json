@@ -1,0 +1,109 @@
+{
+  "game": "Golden Hour Angler",
+  "checks": {
+    "winDayReachedTarget": true,
+    "restartResets": true,
+    "idleDayLoses": true,
+    "soakResolves": true,
+    "noConsoleErrors": true,
+    "noExternalRequests": true
+  },
+  "consoleErrors": [],
+  "externalRequests": [],
+  "winDay": {
+    "mode": "dayend",
+    "paused": false,
+    "catches": 11,
+    "coins": 354,
+    "dayValue": 399,
+    "target": 150,
+    "dayLeft": 0,
+    "won": true,
+    "power": 1,
+    "charging": false,
+    "fight": null,
+    "stats": {
+      "casts": 13,
+      "hooks": 11,
+      "snapped": 0,
+      "escaped": 0,
+      "missed": 2
+    },
+    "upgrades": {
+      "line": 0,
+      "lure": 0,
+      "rod": 1
+    },
+    "wallSeconds": 48.539
+  },
+  "loseDay": {
+    "mode": "dayend",
+    "paused": false,
+    "catches": 0,
+    "coins": 0,
+    "dayValue": 0,
+    "target": 150,
+    "dayLeft": 0,
+    "won": false,
+    "power": 0,
+    "charging": false,
+    "fight": null,
+    "stats": {
+      "casts": 0,
+      "hooks": 0,
+      "snapped": 0,
+      "escaped": 0,
+      "missed": 0
+    },
+    "upgrades": {
+      "line": 0,
+      "lure": 0,
+      "rod": 0
+    }
+  },
+  "soakDay": {
+    "mode": "dayend",
+    "paused": false,
+    "catches": 9,
+    "coins": 352,
+    "dayValue": 397,
+    "target": 150,
+    "dayLeft": 0,
+    "won": true,
+    "power": 0.7455099999999926,
+    "charging": false,
+    "fight": null,
+    "stats": {
+      "casts": 14,
+      "hooks": 10,
+      "snapped": 1,
+      "escaped": 0,
+      "missed": 3
+    },
+    "upgrades": {
+      "line": 0,
+      "lure": 0,
+      "rod": 1
+    },
+    "wallSeconds": 47.02
+  },
+  "screenshots": [
+    {
+      "name": "1-cover-fight.jpg",
+      "bytes": 140956
+    },
+    {
+      "name": "2-deep-bite.jpg",
+      "bytes": 137064
+    },
+    {
+      "name": "3-catch-reveal.jpg",
+      "bytes": 109516
+    },
+    {
+      "name": "4-tackle-shop.jpg",
+      "bytes": 107124
+    }
+  ],
+  "pass": true
+}
