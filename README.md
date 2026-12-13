@@ -1,5 +1,12 @@
 # Golden Hour Angler
 
+[![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/bayusd/golden-hour-angler/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/bayusd/golden-hour-angler/reward.svg)](https://make.fun)
+
+Entered in the [make.fun](https://make.fun) best-fishing-game competition.
+
+
 One sunset, three zones, a logbook to fill. A complete fishing game that
 runs in a desktop browser from static files — no network, no build step,
 keyboard and mouse. All art and sound are generated in code: a cinematic
